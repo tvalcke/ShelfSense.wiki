@@ -12,7 +12,7 @@ Après l'importation d'un fichier, l'utilisateur peut afficher son contenu sous 
 L'utilisateur peut sélectionner plusieurs fichiers CSV importés et les fusionner en un seul fichier. Les données des fichiers sélectionnés sont combinées en un seul tableau, avec l'en-tête provenant du premier fichier. Cette fonctionnalité est utile pour regrouper des informations provenant de plusieurs sources. Après la fusion, l'utilisateur peut choisir de sauvegarder le fichier résultant sous un nouveau nom.
 
 ## 4. Trier un fichier CSV
-Le programme permet de trier les données d'un fichier CSV en fonction de la colonne de l'utilisateur. L'utilisateur peut sélectionner la colonne à trier en choisissant son numéro (ex. : 1 pour la première colonne). Les données sont ensuite triées par ordre croissant selon la colonne choisie, et le tableau trié est affiché. Cette fonctionnalité permet de trier des informations, comme des dates ou des valeurs numériques, pour mieux les analyser.
+Le programme permet de trier les données d'un fichier CSV en fonction de la colonne de l'utilisateur. L'utilisateur peut sélectionner la colonne à trier en choisissant son numéro (ex. : 1 pour la première colonne). Les données sont ensuite triées par ordre croissant selon la colonne choisie, et le tableau trié est affiché. Cette fonctionnalité permet de trier des informations pour mieux les analyser.
 
 # Fonctionnalité SMART
 
