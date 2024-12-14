@@ -1,6 +1,6 @@
 ## Rapport sur l’utilisation des outils d’IA
 
-Pour mon script personnel, j’ai utilisé principalement **ChatGPT** et **Mistral AI** afin de créer la base du code et de l'améliorer au fur et à mesure. Le processus a été itératif : j'ai d'abord demandé à l'IA de générer un code de base, puis j'ai utilisé ces outils pour poser des questions spécifiques sur certaines parties du script. Il m’est arrivé de solliciter l’IA pour générer des morceaux de code que je n'arrivais pas à écrire ou optimiser, et aussi pour m'aider à rédiger des sections de la documentation, notamment les wikis.
+Pour ce script, j’ai utilisé principalement **ChatGPT** et **Mistral AI** afin de créer la base du code et de l'améliorer au fur et à mesure. Le processus a été itératif : j'ai d'abord demandé à l'IA de générer un code de base, puis j'ai utilisé ces outils pour poser des questions spécifiques sur certaines parties du script. Il m’est arrivé de solliciter l’IA pour générer des morceaux de code que je n'arrivais pas à écrire ou optimiser, et aussi pour m'aider à rédiger des sections de la documentation, notamment les wikis.
 
 ### Utilisation des outils
 
